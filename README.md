@@ -7,6 +7,8 @@ Every published variant (cabinets, drawers, microwaves, ovens) ships as MJCF and
 URDF with named joints, grasp points and control semantics. Each one has passed
 MuJoCo checks and a scripted oracle that solves its tasks.
 
+**Maintenance mode.** Feedback from using the assets or linter is welcome in [GitHub Issues](https://github.com/rftlstudio/open-parametric-assets/issues).
+
     python -m pip install mujoco==3.3.7
     python examples/demo/demo.py
 
@@ -16,7 +18,7 @@ MuJoCo checks and a scripted oracle that solves its tasks.
 - **Check an articulated MJCF:** [articulation linter and thresholds](docs/LINT.md)
 - **Generate new variants:** Node.js generator, see [Build a dataset](#build-a-dataset)
 
-Run the commands from a repository checkout. Add `--task open_door_pull_rack --view` to watch the oven, or `--hf` to load models from the pinned Hugging Face release after publication. [Build and publish the verified release](docs/RELEASE.md).
+Run the commands from a repository checkout. Add `--task open_door_pull_rack --view` to watch the oven, or `--hf` to load models from the pinned Hugging Face release. [Build and publish the verified release](docs/RELEASE.md).
 
 To inspect joint motion, collisions and controls on a standalone model:
 
